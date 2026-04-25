@@ -1,0 +1,1 @@
+# capacitores_serie_paralelo
