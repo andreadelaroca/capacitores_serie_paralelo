@@ -1,0 +1,68 @@
+.choice-card {
+    align-items: center;
+    border: 1px solid rgb(203 213 225);
+    border-radius: 0.5rem;
+    color: rgb(51 65 85);
+    cursor: pointer;
+    display: flex;
+    font-size: 0.95rem;
+    font-weight: 700;
+    gap: 0.9rem;
+    justify-content: center;
+    min-height: 4rem;
+    padding: 0.85rem;
+    transition: border-color 150ms ease, background-color 150ms ease, color 150ms ease;
+}
+
+.choice-card input {
+    display: none;
+}
+
+.choice-card.selected {
+    background: rgb(239 246 255);
+    border-color: rgb(37 99 235);
+    color: rgb(29 78 216);
+}
+
+.circuit-line {
+    color: rgb(71 85 105);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    font-size: 0.9rem;
+}
+
+.field-input {
+    border: 1px solid rgb(203 213 225);
+    border-radius: 0.45rem;
+    color: rgb(15 23 42);
+    font-size: 0.95rem;
+    outline: none;
+    padding: 0.75rem 0.85rem;
+    width: 100%;
+}
+
+.field-input:focus {
+    border-color: rgb(37 99 235);
+    box-shadow: 0 0 0 3px rgb(191 219 254);
+}
+
+.result-card {
+    border: 1px solid rgb(226 232 240);
+    border-radius: 0.5rem;
+    padding: 1rem;
+    text-align: center;
+}
+
+.result-card span {
+    color: rgb(100 116 139);
+    display: block;
+    font-size: 0.82rem;
+    font-weight: 700;
+    margin-bottom: 0.55rem;
+}
+
+.result-card strong {
+    color: rgb(29 78 216);
+    display: block;
+    font-size: 1.45rem;
+    line-height: 1.2;
+}
